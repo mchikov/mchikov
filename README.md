@@ -13,15 +13,15 @@
 
 ```python
 class Maksym:
-    studies     = "Applied Computer Science (BEng) @ Lodz University of Technology, 2024–2028"
-    background  = "Software Development, technical college: diploma with honours"
-    grade       = "4.5+ / 5.0"
-    code_in     = ["Python", "Java", "C++", "SQL"]
-    speaks      = {"Ukrainian": "native", "Russian": "native", "Polish": "C1", "English": "B2"}
-    looking_for = "my first IT internship: on-site, hybrid or remote"
+    studies = "Applied CS (BEng) @ Lodz University of Technology"
+    years = "2024–2028, grade 4.5+ / 5.0"
+    background = "Software Development college, diploma with honours"
+    code_in = ["Python", "Java", "C++", "SQL"]
+    speaks = ["Ukrainian", "Russian", "Polish C1", "English B2"]
+    looking_for = "first IT internship (on-site/hybrid/remote)"
 
     def how_i_learn(self):
-        return "by building: 4 hackathons in a year, one podium"
+        return "by building: 4 hackathons in a year, 1 podium"
 ```
 
 ## 🚀 Featured projects
@@ -51,17 +51,9 @@ class Maksym:
 
 ## 🏁 Hackathon journey
 
-```mermaid
-timeline
-    2025 : Commerzbank Colabothon
-         : BimBoopBank, a voice-controlled banking app
-    Nov 14–15, 2026 : NASA Space Apps Challenge
-                    : Last Outpost, a lunar survival game
-    Nov 21–22, 2026 : HackNation, Bydgoszcz
-                    : Vedra, water-deficit reports for farmers
-    Nov 27–28, 2026 : Innovation Hack, Cementownia Warta
-                    : 🥈 2nd place out of 16 teams with LabOK
-```
+<p align="center">
+  <img src="assets/timeline.svg" alt="Hackathon journey: Colabothon 2025, NASA Space Apps 2026, HackNation 2026, Innovation Hack 2026 (2nd place)" width="100%">
+</p>
 
 At Innovation Hack I coordinated our team of four, led the talks with mentors and turned their feedback into new prototype iterations every few hours.
 
