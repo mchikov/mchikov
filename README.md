@@ -14,6 +14,7 @@
 ```python
 class Maksym:
     studies = "Applied CS (BEng) @ Lodz University of Technology"
+    focus = "Software Engineering & Data Analysis"
     years = "2024–2028, grade 4.5+ / 5.0"
     background = "Software Development college, diploma with honours"
     code_in = ["Python", "Java", "C++", "SQL"]
@@ -23,6 +24,12 @@ class Maksym:
     def how_i_learn(self):
         return "by building: 4 hackathons in a year, 1 podium"
 ```
+
+## 🎓 What I study
+
+<p align="center">
+  <img src="assets/studies.svg" alt="Studies: Software Engineering & Data Analysis. Completed: algorithms, OOP, operating systems, networks, databases, concurrency, AI. Now: software engineering, database administration, data science, spatial data analysis, cloud computing. Next: pattern recognition, intelligent data analysis, signal processing, software quality." width="100%">
+</p>
 
 ## 🚀 Featured projects
 

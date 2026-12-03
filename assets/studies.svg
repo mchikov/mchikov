@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="470" viewBox="0 0 1200 470">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#04243E"/>
+      <stop offset="1" stop-color="#0F3F76"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="470" rx="22" fill="url(#bg)"/>
+
+  <g font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+    <text x="48" y="58" font-size="15" font-weight="700" fill="#82C63F" letter-spacing="2">WHAT I STUDY</text>
+    <text x="48" y="92" font-size="26" font-weight="800" fill="#FFFFFF">Applied Computer Science · Software Engineering &amp; Data Analysis</text>
+    <text x="1152" y="58" text-anchor="end" font-size="15" fill="#A9BCD3">Lodz University of Technology · BEng 2024–2028</text>
+
+    <!-- progress bar: 7 semesters -->
+    <g transform="translate(48,118)">
+      <rect width="1104" height="8" rx="4" fill="#FFFFFF" opacity="0.12"/>
+      <rect width="631" height="8" rx="4" fill="#82C63F"/>
+      <rect x="473" width="158" height="8" fill="#82C63F" opacity="0.55">
+        <animate attributeName="opacity" values="0.55;1;0.55" dur="2.4s" repeatCount="indefinite"/>
+      </rect>
+      <text x="0" y="30" font-size="13" fill="#A9BCD3">sem 1</text>
+      <text x="631" y="30" text-anchor="end" font-size="13" font-weight="700" fill="#82C63F">sem 5 · now</text>
+      <text x="1104" y="30" text-anchor="end" font-size="13" fill="#A9BCD3">sem 7 · thesis</text>
+    </g>
+
+    <!-- column 1 -->
+    <g transform="translate(48,190)">
+      <rect width="348" height="250" rx="16" fill="#FFFFFF" opacity="0.06"/>
+      <text x="22" y="38" font-size="14" font-weight="700" fill="#A9BCD3" letter-spacing="1.5">✓ COMPLETED · SEM 1–4</text>
+      <g font-size="16" fill="#E8EEF5">
+        <text x="22" y="74">Algorithms &amp; Data Structures</text>
+        <text x="22" y="100">Object-Oriented Programming</text>
+        <text x="22" y="126">Operating Systems</text>
+        <text x="22" y="152">Computer Networks · Databases</text>
+        <text x="22" y="178">Concurrent Programming</text>
+        <text x="22" y="204">AI &amp; Expert Systems</text>
+        <text x="22" y="230">Numerical Methods · Cryptography</text>
+      </g>
+    </g>
+
+    <!-- column 2 -->
+    <g transform="translate(426,190)">
+      <rect width="348" height="250" rx="16" fill="#82C63F" opacity="0.14"/>
+      <rect width="348" height="250" rx="16" fill="none" stroke="#82C63F" stroke-width="2"/>
+      <text x="22" y="38" font-size="14" font-weight="700" fill="#82C63F" letter-spacing="1.5">● NOW · SEM 5</text>
+      <g font-size="16" fill="#FFFFFF">
+        <text x="22" y="74">Software Engineering</text>
+        <text x="22" y="100">Database Administration &amp; Programming</text>
+        <text x="22" y="126">Intro to Data Science</text>
+        <text x="22" y="152">Spatial Data Analysis</text>
+        <text x="22" y="178">Cloud Computing Systems</text>
+        <text x="22" y="204">Applications in Interpreted Languages</text>
+        <text x="22" y="230">Metaheuristics</text>
+      </g>
+    </g>
+
+    <!-- column 3 -->
+    <g transform="translate(804,190)">
+      <rect width="348" height="250" rx="16" fill="#FFFFFF" opacity="0.06"/>
+      <text x="22" y="38" font-size="14" font-weight="700" fill="#A9BCD3" letter-spacing="1.5">→ NEXT · SEM 6–7</text>
+      <g font-size="16" fill="#C3D3E0">
+        <text x="22" y="74">Pattern Recognition Systems</text>
+        <text x="22" y="100">Intelligent Data Analysis</text>
+        <text x="22" y="126">Digital Signal Processing</text>
+        <text x="22" y="152">Software Engineering Workshop</text>
+        <text x="22" y="178">Software Quality Assurance</text>
+        <text x="22" y="204">Competence Project</text>
+        <text x="22" y="230">Internship · Bachelor's thesis</text>
+      </g>
+    </g>
+  </g>
+</svg>
